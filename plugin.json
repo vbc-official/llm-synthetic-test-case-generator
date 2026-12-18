@@ -1,0 +1,17 @@
+{
+  "name": "llm-synthetic-test-case-generator",
+  "displayName": "Generating Adversarial and Edge-Case Synthetic Eval Datasets (Sinh tập dữ liệu đánh giá tổng hợp đối kháng và trường hợp biên)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/llm-synthetic-test-case-generator",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Generating Adversarial and Edge-Case Synthetic Eval Datasets | Sinh tập dữ liệu đánh giá tổng hợp đối kháng và trường hợp biên - Tạo tập dữ liệu đánh giá tổng hợp đa dạng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply llm-synthetic-test-case-generator (Sinh tập dữ liệu đánh giá tổng hợp đối kháng và trường hợp biên) to my current task",
+    "Validate inputs and checklist for llm-synthetic-test-case-generator"
+  ]
+}
